@@ -1,0 +1,120 @@
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 129ms
+✓ Running next.config.ts took 30ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 393ms
+✓ Running next.config.ts took 1804ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 454ms
+✓ Running next.config.ts took 1139ms
+[scheduler] started (daily at 11:00)
+[2026-11-16T10:02:58.098Z] [PID: 7040] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Mon Nov 16 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 490ms
+✓ Running next.config.ts took 107ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 477ms
+✓ Running next.config.ts took 1764ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 380ms
+✓ Running next.config.ts took 1057ms
+[scheduler] started (daily at 11:00)
+reminder run failed Error: Unable to fetch data. The request could not be resolved.
+    at eq (D:\GitHub\invoice-reminder\invoice-reminder\.next\server\chunks\[root-of-the-server]__1ebsdrj3u5m6t._.js:5:46111)
+    at async A (D:\GitHub\invoice-reminder\invoice-reminder\.next\server\chunks\[root-of-the-server]__1ebsdrj3u5m6t._.js:5:48187)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 373ms
+✓ Running next.config.ts took 1697ms
+[scheduler] started (daily at 11:00)
+[2026-11-25T10:14:05.601Z] [PID: 8356] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Wed Nov 25 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 461ms
+✓ Running next.config.ts took 1113ms
+[scheduler] started (daily at 11:00)
+reminder run failed Error: Unable to fetch data. The request could not be resolved.
+    at eq (D:\GitHub\invoice-reminder\invoice-reminder\.next\server\chunks\[root-of-the-server]__1ebsdrj3u5m6t._.js:5:46111)
+    at async A (D:\GitHub\invoice-reminder\invoice-reminder\.next\server\chunks\[root-of-the-server]__1ebsdrj3u5m6t._.js:5:48187)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 467ms
+✓ Running next.config.ts took 1525ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 421ms
+✓ Running next.config.ts took 2.3s
+[scheduler] started (daily at 11:00)
+[2026-11-29T16:50:17.467Z] [PID: 7348] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Sun Nov 29 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 284ms
+✓ Running next.config.ts took 60ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 744ms
+✓ Running next.config.ts took 3.3s
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 699ms
+✓ Running next.config.ts took 2.1s
+[scheduler] started (daily at 11:00)
+[2026-12-05T11:05:52.884Z] [PID: 7624] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Sat Dec 05 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 953ms
+✓ Running next.config.ts took 1978ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 544ms
+✓ Running next.config.ts took 1970ms
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 816ms
+✓ Running next.config.ts took 2.3s
+[scheduler] started (daily at 11:00)
+[2026-12-10T10:20:27.230Z] [PID: 7148] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Thu Dec 10 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 745ms
+✓ Running next.config.ts took 2.5s
+[scheduler] started (daily at 11:00)
+▲ Next.js 16.4.6
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 604ms
+✓ Running next.config.ts took 2.3s
+[scheduler] started (daily at 11:00)
+[2026-12-13T11:51:11.912Z] [PID: 6072] [32m[NODE-CRON][32m [33m[WARN][0m missed execution at Sun Dec 13 2026 11:00:00 GMT+0100 (Central European Standard Time)! Possible blocking IO or high CPU user at the same process used by node-cron.
